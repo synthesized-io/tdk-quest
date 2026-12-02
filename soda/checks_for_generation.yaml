@@ -91,15 +91,17 @@ checks for payment:
 checks for address:
   - row_count = 603:
       name: 0 - The number of addresses should not change
-  - row_count = 1:
-      name: 1.3 - There is a synthetic address - "323 Meghan Mill, Randallshire, CA W00 9SU"
-      filter: address = '323 Meghan Mill, Randallshire, CA W00 9SU' and postal_code = 'ZV8 2GY'
-  - row_count = 1:
-      name: 1.3 - There is a synthetic address - "6715 Sunshine Squares, Estebantown, MO TU29 5XD"
-      filter: address = '6715 Sunshine Squares, Estebantown, MO TU29 5XD' and postal_code = 'NB14 9QN'
-  - row_count = 1:
-      name: 1.3 - There is a synthetic address - "88190 Phillip Ports, East Kanesha, CO HF2 2NX"
-      filter: address = '88190 Phillip Ports, East Kanesha, CO HF2 2NX' and postal_code = 'E5 4TJ'
+  # 1.3 address checks test the shape of GENERATION output rather than exact
+  # generated values, so they do not depend on the faker library version.
+  - row_count = 0:
+      name: 1.3 - Every address is a generated full address ("street, town, region postcode")
+      filter: address is null or address not like '%, %, %'
+  - row_count = 0:
+      name: 1.3 - Every generated address has a postal code
+      filter: postal_code is null or postal_code = ''
+  - row_count = 0:
+      name: 1.3 - No original address remains - "47 MySakila Drive", "28 MySQL Boulevard", "23 Workhaven Lane"
+      filter: address in ('47 MySakila Drive', '28 MySQL Boulevard', '23 Workhaven Lane')
 
 checks for staff:
   - row_count = 1800:
