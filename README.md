@@ -170,6 +170,12 @@ When the tests pass, congratulations! You have successfully set up the team's ne
 
 It is important to mention that throughout all the challenges, only 1 config file should be produced. Each challenge you complete should build up that config file so by the last challenge you have a file that passes all validations.
 
+**That config file is what you submit.** When you have finished, copy the final config from the workflow editor into a `.yaml` file and attach that file to the Synthesized Quest assignment in the Partner Academy. Attach it as a file rather than pasting its contents into the text box: the box strips indentation, which leaves the YAML unreadable.
+
+**Send one config, not one per challenge.** If you kept a separate file as you went — `challenge_01.yaml`, `challenge_02.yaml` and so on — send only the last one, the cumulative version that passes every validation. We do not guess which of several files is your submission, so an archive holding more than one config cannot be graded.
+
+Screenshots of the validators passing are not needed. Your config file is what we grade.
+
 ## Challenge 1: Masking the right data
 
 With the new non-production database, the team can start testing properly. It's great that it doesn't include any personal data, but the team start commenting that some data doesn't look the way they expect it to. 
@@ -315,6 +321,8 @@ When you are happy, check your work by running:
 Update the workflow configuration file and rerun the transformation and tests until you receive the `All is good` message in your terminal.
 
 ## Summing up the results
+
+**Before you finish: submit your config file.** Attach your single, final `.yaml` to the Synthesized Quest assignment in the Partner Academy, as described under [Challenge Expectations](#challenge-expectations).
 
 Congratulations! If you've reached this point, it implies that:
 
