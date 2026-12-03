@@ -64,6 +64,8 @@ In a recent team meeting, a decision was made to optimize the bug fixing and per
 
 This project relies on the Synthesized TDK. You will need to run a Synthesized demo environment by following the instructions in the [Synthesized User Guide](https://docs.synthesized.io/tdk/latest/user_guide/010_get_started/quickstart).
 
+The Challenge 1 and 2 validators were last tested with Synthesized TDK 1.188.0 (December 2026).
+
 You will need to download and unzip the latest version of governor-compose.zip and unzip it. **Navigate to the unzipped directory** and run:
 
    ```bash
